@@ -1,0 +1,27 @@
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 临时文件和日志
+*.log
+*.tmp
+.backup_*
+
+# 元数据（运行时生成）
+.meta/
+
+# 审查过程文件（不需要提交）
+opus_*.txt
+opus_*.log
+gpt54_review.log
+gemini_review.log
+grok_review.log
+OPTIMIZE_REQUEST.md
+
+# 数据文件（运行时生成，但示例可以保留）
+# LEARNINGS.md
+# ERRORS.md
+# FEATURE_REQUESTS.md
